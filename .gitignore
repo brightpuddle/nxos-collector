@@ -10,3 +10,4 @@ config.yaml
 dist/
 nxos-collector
 nxos-collector.exe
+.aider*
