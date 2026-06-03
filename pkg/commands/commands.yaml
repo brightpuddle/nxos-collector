@@ -1,0 +1,52 @@
+- name: version
+  command: "show version"
+- name: running_config
+  command: "show running-config"
+- name: interfaces
+  command: "show interface"
+- name: ip_interface
+  command: "show ip interface brief"
+- name: vlan
+  command: "show vlan"
+- name: vrf
+  command: "show vrf"
+- name: bgp_summary
+  command: "show bgp summary"
+- name: ospf
+  command: "show ip ospf"
+- name: cdp_neighbors
+  command: "show cdp neighbors detail"
+- name: lldp_neighbors
+  command: "show lldp neighbors detail"
+- name: nve_vni
+  command: "show nve vni"
+- name: nve_peers
+  command: "show nve peers"
+- name: vpc
+  command: "show vpc"
+- name: vpc_consistency
+  command: "show vpc consistency-parameters global"
+- name: port_channel
+  command: "show port-channel summary"
+- name: mac_table
+  command: "show mac address-table"
+- name: arp
+  command: "show ip arp"
+- name: route
+  command: "show ip route"
+- name: bgp_neighbors
+  command: "show bgp neighbors"
+- name: feature
+  command: "show feature"
+- name: module
+  command: "show module"
+- name: environment
+  command: "show environment"
+- name: ntp
+  command: "show ntp status"
+- name: logging
+  command: "show logging"
+- name: aaa
+  command: "show aaa"
+- name: tacacs
+  command: "show tacacs-server"

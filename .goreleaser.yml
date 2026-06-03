@@ -1,0 +1,34 @@
+version: 2
+
+before:
+  hooks:
+    - rm -rf dist
+    - go mod tidy
+    - go generate ./...
+
+builds:
+  - id: nxos-collector
+    binary: nxos-collector
+    main: ./cmd/nxos-collector
+    targets:
+      - windows_amd64_v1
+      - linux_amd64_v1
+      - darwin_arm64
+    env:
+      - CGO_ENABLED=0
+    tags:
+      - netgo
+      - static_build
+
+release:
+  github:
+    owner: brightpuddle
+    name: nxos-collector
+
+archives:
+  - id: collector
+    formats: ["zip"]
+    files:
+      - README.md
+      - LICENSE
+      - devices-example.yaml

@@ -1,0 +1,23 @@
+# nxos-collector configuration example
+# Copy to devices.yaml and fill in your device details.
+# devices.yaml is gitignored by default.
+
+# Global defaults applied to all devices unless overridden.
+global:
+  username: ""         # prompted if empty
+  password: ""         # prompted if empty (per unique username)
+  timeout: 30          # SSH connect/read timeout in seconds
+  concurrency: 5       # parallel device connections
+  verbose: false
+  confirm: false       # skip "press enter to exit" prompt
+
+devices:
+  - name: "leaf-01"
+    host: "10.0.0.1"
+    # username: ""  # inherits from global
+    # password: ""  # inherits from global
+
+  - name: "spine-01"
+    host: "10.0.0.2"
+    username: "admin"   # override per-device
+    # password: ""      # prompted once per unique username
