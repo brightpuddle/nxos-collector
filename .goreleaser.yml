@@ -32,3 +32,5 @@ archives:
       - README.md
       - LICENSE
       - devices-example.yaml
+      - nxos_collector.py
+      - requirements.txt

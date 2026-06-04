@@ -6,6 +6,9 @@ config.yaml
 *.zip
 *.log
 
+# Generated files
+nxos_collector.py
+
 # Build artifacts
 dist/
 nxos-collector
