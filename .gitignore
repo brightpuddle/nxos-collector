@@ -11,6 +11,6 @@ nxos_collector.py
 
 # Build artifacts
 dist/
-nxos-collector
-nxos-collector.exe
+/nxos-collector
+/nxos-collector.exe
 .aider*
