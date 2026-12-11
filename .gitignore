@@ -14,3 +14,6 @@ dist/
 /nxos-collector
 /nxos-collector.exe
 .aider*
+
+# OS files
+.DS_Store
